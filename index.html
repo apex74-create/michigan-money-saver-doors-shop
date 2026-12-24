@@ -147,15 +147,12 @@
   /* The sliding board: Instacart-style tiles, but glass. */
   .rail {
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
     padding: 6px 2px 14px 2px;
-    -webkit-overflow-scrolling: touch;
   }
   .tile {
-    flex: 0 0 238px;
-    scroll-snap-align: start;
+    flex: 1 1 200px;
     background: rgba(255,255,255,.72);
     -webkit-backdrop-filter: blur(8px);
     backdrop-filter: blur(8px);
